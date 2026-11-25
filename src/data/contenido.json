@@ -111,11 +111,11 @@
     },
     {
       "publicar": false,
-      "pendiente": "El Consejo aún no ha tratado sede ni fechas.",
+      "pendiente": "Sede definida: Sede de Occidente (sesión 17-2026, acta SR-CIE-77-2026). Faltan las fechas; publicar cuando el Consejo las apruebe (sin novedades en la sesión 22-2026).",
       "inicio": "2027-08-01",
       "fin": "2027-08-31",
       "titulo": "XV Simposio de Informática Empresarial",
-      "lugar": "Sede por definir",
+      "lugar": "Sede de Occidente",
       "modalidad": "Presencial",
       "estado": "En organización",
       "texto_fecha": "2027",
@@ -381,37 +381,43 @@
     }
   ],
   "compromiso_publicado": false,
-  "compromiso_pendiente": "Se publica cuando SINAES apruebe el Compromiso de Mejora 2027–2030 (observación de la CAGC, 27-10-2026).",
+  "compromiso_pendiente": "Versión final (seis objetivos) aprobada en firme por el Consejo de Carrera en la sesión 22-2026 (20-11-2026) y enviada al Consejo de Área de Sedes Regionales (oficio SR-CIE-76-2026). Siguen la Vicerrectoría de Docencia, la Rectoría y SINAES. Se publica cuando SINAES la apruebe (observación de la CAGC, 27-10-2026).",
   "compromiso": [
     {
       "n": 1,
       "nombre": "Estrategia de comunicación intersedes",
-      "texto": "Estandarizar la información de la carrera en los sitios web de sedes y recintos (malla curricular, ficha profesiográfica, créditos) y divulgar los manuales de seguridad, higiene y salud ocupacional.",
+      "texto": "Crear una estrategia de comunicación que estandarice la información de la carrera en los sitios web de sedes y recintos (malla curricular, ficha profesiográfica y total de créditos) y divulgue la normativa, los manuales de seguridad, higiene y salud ocupacional y los recursos institucionales de apoyo a la investigación.",
       "plazo": "2027–2030"
     },
     {
       "n": 2,
       "nombre": "Seguimiento a la accesibilidad",
-      "texto": "Dar seguimiento a las obras que garantizan el acceso de personas con discapacidad en Paraíso, Liberia y la Sede del Sur.",
+      "texto": "Dar seguimiento, mediante consultas anuales, a las condiciones de acceso de la población estudiantil con discapacidad en el Recinto de Liberia y la Sede del Sur.",
       "plazo": "2027–2030"
     },
     {
       "n": 3,
       "nombre": "Vinculación académica",
-      "texto": "Formalizar la vinculación con convenios, redes y programas, y publicar un boletín digital con los resultados de investigación.",
+      "texto": "Dar continuidad a la vinculación de la carrera con convenios, redes y programas de docencia, investigación y acción social, y divulgar sus resultados en un boletín digital intersedes.",
       "plazo": "2027–2028"
     },
     {
       "n": 4,
-      "nombre": "Protocolo de revisión del plan de estudios",
-      "texto": "Crear un mecanismo formal de evaluación, reflexión y actualización periódica del Plan 07.",
-      "plazo": "2028–2030"
+      "nombre": "Gestión de la carrera y revisión del plan de estudios",
+      "texto": "Documentar los procesos de gestión de la carrera en todas las sedes y recintos, dar seguimiento anual al plan de transición y al Plan 07, y formalizar un protocolo de revisión y actualización periódica del plan de estudios.",
+      "plazo": "2027–2030"
     },
     {
       "n": 5,
       "nombre": "Inserción laboral",
-      "texto": "Consultar a la población graduada sobre el mercado laboral y preparar al estudiantado de cuarto año para insertarse en él.",
+      "texto": "Consultar a la población graduada sobre el mercado laboral y, con esa base, preparar al estudiantado de cuarto año para insertarse en él.",
       "plazo": "2028–2030"
+    },
+    {
+      "n": 6,
+      "nombre": "Formación del personal y equipo especializado",
+      "texto": "Renovar el Plan de Desarrollo Académico de lo Docente a lo Disciplinar 2023–2026 y dar seguimiento a la capacitación del personal administrativo y al plan de reemplazo de equipo especializado.",
+      "plazo": "2027–2030"
     }
   ],
   "desarrollo_docente": {
@@ -688,7 +694,7 @@
     },
     {
       "p": "¿El inglés de la carrera se puede convalidar?",
-      "r": "Los cursos de inglés del Plan 07 tienen objetivos de nivel definidos (A2 a B2+). Cada solicitud se analiza con el mismo instrumento; el curso LM-1030 del Plan 01 no convalida ninguno de los nuevos cursos de inglés."
+      "r": "Los cursos de inglés del Plan 07 tienen objetivos de nivel definidos (del A1 al B2). Cada solicitud se analiza con el mismo instrumento; el curso LM-1030 del Plan 01 no convalida ninguno de los nuevos cursos de inglés."
     },
     {
       "p": "¿Cómo puedo dar clases en la carrera?",
@@ -735,6 +741,16 @@
     }
   ],
   "investigacion_destacada": [
+    {
+      "codigo": "530-C6-369",
+      "publicar": false,
+      "pendiente": "Aprobado por la Vicerrectoría de Investigación (oficio VI-7223-2026, 09-11-2026; formulación OPLAU Pry01-237-2027, estado «Aprobado»). Antes de publicar: (1) que el Consejo de Carrera lo conozca y avale su difusión, porque el investigador principal coordina el Consejo (no se trató en la sesión 22-2026); (2) aclarar la vigencia: el oficio VI fija del 29-10-2026 al 28-10-2028 y el reporte de OPLAU del 01-04-2026 al 01-04-2028. Al publicar, completar «presentado» con la sesión en que se conozca.",
+      "titulo": "Estudio del Procesamiento de Lenguaje Natural (PLN) en la gestión académica y administrativa de la Sede del Caribe de la Universidad de Costa Rica, para diagnosticar su influencia en la interpretación de la información institucional y en los procesos de toma de decisiones universitarias",
+      "sede": "Sede del Caribe",
+      "equipo": "Itorino Espinoza Torres (investigador principal), Carlos Alberto Morales Castro y Rodrigo Torres Sánchez (investigadores asociados)",
+      "resumen": "Analiza cómo el análisis automatizado de textos institucionales influye en la atención de consultas sobre normativa y en el uso de los comentarios de la evaluación docente, con la Sede del Caribe como caso de estudio. Estudiantes de la carrera apoyan la organización del corpus y la prueba de prototipos. Vigente hasta octubre de 2028.",
+      "presentado": ""
+    },
     {
       "codigo": "580-C6-181",
       "titulo": "Factores que influyen en la intención de investigar de docentes de la carrera de Bachillerato en Informática Empresarial de las sedes regionales de la Universidad de Costa Rica",
@@ -848,9 +864,9 @@
           {
             "codigo": "Pry01-279-2027",
             "publicar": false,
-            "pendiente": "En la Vicerrectoría de Acción Social con ajustes solicitados; publicar al quedar aprobado.",
+            "pendiente": "Aprobado por la Comisión de Acción Social; en la Vicerrectoría con ajustes solicitados aún no atendidos (Taller 24, 23-10-2026). Sin novedades al 25-11-2026. Publicar al quedar aprobado.",
             "titulo": "Explorador@s de píxeles: habilidades escolares en ciencias y matemáticas mediante el diseño 3D",
-            "estado": "En trámite ante la Comisión de Acción Social",
+            "estado": "En trámite ante la Vicerrectoría de Acción Social",
             "texto": "Propuesta del Recinto de Turrialba en la modalidad de educación permanente y servicios."
           },
           {
@@ -963,7 +979,7 @@
       },
       {
         "publicar": false,
-        "pendiente": "Compromiso de Mejora 2027–2030 aún no aprobado por SINAES.",
+        "pendiente": "Compromiso de Mejora 2027–2030 aún no aprobado por SINAES (versión final del Consejo del 20-11-2026 en trámite; el objetivo 3 no cambió de fondo).",
         "fuente": "Compromiso de Mejora 2027–2030, objetivo 3",
         "texto": "Dar continuidad a la vinculación académica mediante convenios, redes y programas de docencia, investigación y acción social, con un listado anual de docentes vinculados y un boletín digital, ambos en 2028."
       }

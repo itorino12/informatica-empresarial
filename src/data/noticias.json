@@ -1,4 +1,19 @@
 [
+{
+ "id": "proyecto-pln-sede-caribe-2026",
+ "publicar": false,
+ "pendiente": "Aprobado por la Vicerrectoría de Investigación (oficio VI-7223-2026, 09-11-2026; formulación OPLAU Pry01-237-2027, estado «Aprobado»). Antes de publicar: (1) que el Consejo de Carrera lo conozca y avale su difusión, porque el investigador principal coordina el Consejo (no se trató en la sesión 22-2026); (2) aclarar la vigencia: el oficio VI fija del 29-10-2026 al 28-10-2028 y el reporte de OPLAU del 01-04-2026 al 01-04-2028.",
+ "fecha": "2026-11-09",
+ "categoria": "Investigación",
+ "titulo": "La Vicerrectoría de Investigación aprueba un estudio sobre procesamiento de lenguaje natural en la gestión de la Sede del Caribe",
+ "resumen": "El proyecto 530-C6-369 analizará cómo el análisis automatizado de textos institucionales influye en la atención de consultas y en el uso de la evaluación docente. Participarán estudiantes de Informática Empresarial.",
+ "cuerpo": [
+  "Mediante el oficio VI-7223-2026, del 9 de noviembre de 2026, la Vicerrectoría de Investigación aprobó la inscripción del proyecto 530-C6-369 «Estudio del Procesamiento de Lenguaje Natural (PLN) en la gestión académica y administrativa de la Sede del Caribe de la Universidad de Costa Rica, para diagnosticar su influencia en la interpretación de la información institucional y en los procesos de toma de decisiones universitarias». El proyecto está adscrito a la Coordinación de Investigación del Recinto de Limón y cuenta con la aprobación del Comité Ético Científico.",
+  "El estudio toma la Sede del Caribe como caso en dos ámbitos: la atención de consultas estudiantiles sobre normativa y el análisis de los comentarios cualitativos de la evaluación docente, que se trabajarán de forma anonimizada. Más que desarrollar una herramienta, busca entender cómo el análisis automatizado de textos cambia la manera en que la universidad interpreta su información y toma decisiones.",
+  "El equipo lo integran Itorino Espinoza Torres, investigador principal, y Carlos Alberto Morales Castro y Rodrigo Torres Sánchez, investigadores asociados. Estudiantes de Informática Empresarial de la Sede del Caribe participarán, con supervisión, en la organización del corpus documental y en la configuración y prueba de los prototipos que sirven como instrumentos del estudio. El proyecto estará vigente hasta el 28 de octubre de 2028."
+ ],
+ "enlace": "investigacion.html#destacados"
+},
  {
   "id": "acreditacion-sinaes-2026",
   "fecha": "2026-11-10",
@@ -240,7 +255,8 @@
   "titulo": "Se conforma la comisión organizadora del Simposio de Informática Empresarial 2027",
   "resumen": "En la sesión ordinaria 17-2026 también se aprobó el protocolo de planificación de programas de curso del III ciclo 2026.",
   "cuerpo": [
-   "El Consejo de Carrera Intersedes conformó en su sesión ordinaria 17-2026 la comisión que organizará el próximo Simposio de Informática Empresarial, que se celebrará en 2027.",
+   "El Consejo de Carrera Intersedes conformó en su sesión ordinaria 17-2026 la Comisión del Simposio de Informática Empresarial. La integran el Mag. César Gabriel Lara Vanegas, por la Sede de Guanacaste (simposio 2026); el Mag. Rafael Ángel García Chevez, por la Sede de Occidente, que tendrá a cargo el simposio de 2027; y el Mag. Wilber Rodríguez Recinos, por la Sede del Atlántico (simposio 2028).",
+   "La comisión dará continuidad de un año a otro a la organización del simposio: personas conferencistas, ejecución del presupuesto, alimentación y demás aspectos logísticos. También impulsará un repositorio unificado del simposio, administrado desde este sitio. Las fechas del simposio de 2027 aún no se han definido.",
    "En la misma sesión se aprobó el Protocolo de Planificación de Cursos del III ciclo 2026, que guía la elaboración coordinada de los programas que se imparten en el verano en las distintas sedes y recintos."
   ],
   "enlace": "simposio.html"
