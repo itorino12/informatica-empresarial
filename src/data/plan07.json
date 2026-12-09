@@ -341,7 +341,7 @@
    "t": 3,
    "p": 3,
    "req": [],
-   "desc": "Desarrollo integrado de las cuatro habilidades lingüísticas hacia el nivel A2 del Marco Común Europeo, en contextos técnicos y empresariales básicos."
+   "desc": "Desarrollo integrado de las cuatro habilidades lingüísticas en el nivel A1 del Marco Común Europeo de Referencia, en contextos técnicos y empresariales básicos."
   },
   {
    "sigla": "IF-0014",
@@ -354,7 +354,7 @@
    "req": [
     "IF-0013"
    ],
-   "desc": "Consolidación hacia el nivel B1: comprensión de textos técnicos, redacción de correos y participación en discusiones de negocios."
+   "desc": "Avance hacia el nivel A2: comprensión de textos técnicos, redacción de correos y participación en discusiones de negocios."
   },
   {
    "sigla": "IF-0015",
@@ -421,7 +421,7 @@
    "req": [
     "IF-0014"
    ],
-   "desc": "Avance hacia el nivel B2: lectura de documentación técnica compleja, redacción de informes y presentaciones sobre temas de TI."
+   "desc": "Avance hacia el nivel B1: lectura de documentación técnica compleja, redacción de informes y presentaciones sobre temas de TI."
   },
   {
    "sigla": "IF-0019",
@@ -472,7 +472,7 @@
    "req": [
     "IF-0018"
    ],
-   "desc": "Consolidación en nivel B2+: negociación, gestión de reuniones de proyectos de TI y comprensión de artículos de investigación."
+   "desc": "Consolidación en el nivel B2: negociación, gestión de reuniones de proyectos de TI y comprensión de artículos de investigación."
   },
   {
    "sigla": "RP-",
@@ -671,7 +671,7 @@
   {
    "aspecto": "Inglés",
    "p01": "Dos cursos de estrategias de lectura",
-   "p07": "Inglés I, II, III y IV obligatorios, del nivel A2 al B2+"
+   "p07": "Inglés I, II, III y IV obligatorios, del nivel A1 al B2"
   },
   {
    "aspecto": "Desarrollo de software",
