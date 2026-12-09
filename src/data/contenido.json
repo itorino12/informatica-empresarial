@@ -104,9 +104,9 @@
       "inicio": "2026-12-02",
       "fin": "2026-12-02",
       "titulo": "Charla con la población egresada: de las señales de la Tierra a la sismología inteligente",
-      "lugar": "Zoom, 5:30 p. m. (ID 853 3123 4407)",
+      "lugar": "Zoom, 5:30 p. m.",
       "modalidad": "Virtual",
-      "estado": "Aprobada",
+      "estado": "Realizada",
       "enlace": "noticias.html#charla-egresados-sismologia-2026"
     },
     {
@@ -738,6 +738,12 @@
       "titulo": "Agentic AI: Acelerando la Transformación Digital",
       "persona": "Andrea Blanco Flores, Microsoft",
       "detalle": "9 de julio de 2026. Unas 75 personas; recomendación promedio de 9,02 sobre 10."
+    },
+    {
+      "periodo": "II ciclo 2026",
+      "titulo": "De las señales de la Tierra a la sismología inteligente: evolución de la inteligencia artificial y el reconocimiento de patrones en sismología",
+      "persona": "M.Sc. Sebastián Gamboa Chacón, OVSICORI-UNA",
+      "detalle": "2 de diciembre de 2026, de forma virtual por Zoom."
     }
   ],
   "investigacion_destacada": [

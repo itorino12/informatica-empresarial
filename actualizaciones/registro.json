@@ -1,14 +1,74 @@
 {
- "ultima_revision": "2026-12-02T08:00:00-06:00",
+ "ultima_revision": "2026-12-09T08:00:00-06:00",
  "nota": "Registro incremental. Las revisiones anteriores quedan resumidas por categoría; un archivo ya registrado solo se revisa de nuevo si se modifica después de 'ultima_revision' o si está 'pendiente de decisión' (se arrastra en 'archivos'). No se registran datos personales: los archivos con datos de personas se agrupan por categoría, sin nombres.",
  "revisiones": [
-  {"fecha": "2026-10-21", "rama": "actualizacion-2026-10-21", "cambios_publicados": 0, "archivos_revisados": 286, "pendientes": 8},
-  {"fecha": "2026-10-28", "rama": "actualizacion-2026-10-28", "cambios_publicados": 4, "archivos_revisados": 38, "pendientes": 6, "nota": "Sin acceso de escritura a GitHub."},
-  {"fecha": "2026-11-04", "rama": "actualizacion-2026-11-04", "cambios_publicados": 0, "archivos_revisados": "≈122", "pendientes": 7, "nota": "Sin acceso de escritura a GitHub."},
-  {"fecha": "2026-11-11", "rama": "actualizacion-2026-11-11", "cambios_publicados": 0, "archivos_revisados": "≈140", "pendientes": 9, "nota": "Sin acceso de escritura a GitHub."},
-  {"fecha": "2026-11-18", "rama": "actualizacion-2026-11-18", "cambios_publicados": 0, "cambios_ocultos_actualizados": 1, "archivos_revisados": "≈40", "pendientes": 10, "nota": "Sin acceso de escritura a GitHub."},
-  {"fecha": "2026-11-25", "rama": "actualizacion-2026-11-25", "cambios_publicados": 2, "cambios_ocultos_actualizados": 4, "archivos_revisados": "≈215 modificados desde el 18-11 (≈190 de datos personales de postulantes, no abiertos; 9 leídos en detalle)", "pendientes": 9, "nota": "Quinta semana sin acceso de escritura a GitHub (403 del proxy)."},
-  {"fecha": "2026-12-02", "rama": "actualizacion-2026-12-02", "cambios_publicados": 1, "cambios_ocultos_actualizados": 0, "archivos_revisados": "5 modificados desde el 25-11 dentro de la carpeta compartida (1 leído en detalle; 2 matrices de oferentes con datos personales, no abiertas; 2 carpetas)", "pendientes": 10, "nota": "Sexta semana sin acceso de escritura a GitHub (403 del proxy). La rama incluye el commit del 25-11 (nunca llegó a main) más el de esta semana; parche acumulado en el proyecto (claude/actualizacion-2026-12-02.patch)."}
+  {
+   "fecha": "2026-10-21",
+   "rama": "actualizacion-2026-10-21",
+   "cambios_publicados": 0,
+   "archivos_revisados": 286,
+   "pendientes": 8
+  },
+  {
+   "fecha": "2026-10-28",
+   "rama": "actualizacion-2026-10-28",
+   "cambios_publicados": 4,
+   "archivos_revisados": 38,
+   "pendientes": 6,
+   "nota": "Sin acceso de escritura a GitHub."
+  },
+  {
+   "fecha": "2026-11-04",
+   "rama": "actualizacion-2026-11-04",
+   "cambios_publicados": 0,
+   "archivos_revisados": "≈122",
+   "pendientes": 7,
+   "nota": "Sin acceso de escritura a GitHub."
+  },
+  {
+   "fecha": "2026-11-11",
+   "rama": "actualizacion-2026-11-11",
+   "cambios_publicados": 0,
+   "archivos_revisados": "≈140",
+   "pendientes": 9,
+   "nota": "Sin acceso de escritura a GitHub."
+  },
+  {
+   "fecha": "2026-11-18",
+   "rama": "actualizacion-2026-11-18",
+   "cambios_publicados": 0,
+   "cambios_ocultos_actualizados": 1,
+   "archivos_revisados": "≈40",
+   "pendientes": 10,
+   "nota": "Sin acceso de escritura a GitHub."
+  },
+  {
+   "fecha": "2026-11-25",
+   "rama": "actualizacion-2026-11-25",
+   "cambios_publicados": 2,
+   "cambios_ocultos_actualizados": 4,
+   "archivos_revisados": "≈215 modificados desde el 18-11 (≈190 de datos personales de postulantes, no abiertos; 9 leídos en detalle)",
+   "pendientes": 9,
+   "nota": "Quinta semana sin acceso de escritura a GitHub (403 del proxy)."
+  },
+  {
+   "fecha": "2026-12-02",
+   "rama": "actualizacion-2026-12-02",
+   "cambios_publicados": 1,
+   "cambios_ocultos_actualizados": 0,
+   "archivos_revisados": "5 modificados desde el 25-11 dentro de la carpeta compartida (1 leído en detalle; 2 matrices de oferentes con datos personales, no abiertas; 2 carpetas)",
+   "pendientes": 10,
+   "nota": "Sexta semana sin acceso de escritura a GitHub (403 del proxy). La rama incluye el commit del 25-11 (nunca llegó a main) más el de esta semana; parche acumulado en el proyecto (claude/actualizacion-2026-12-02.patch)."
+  },
+  {
+   "fecha": "2026-12-09",
+   "rama": "actualizacion-2026-12-09",
+   "cambios_publicados": 1,
+   "cambios_ocultos_actualizados": 0,
+   "archivos_revisados": "≈190 creados o modificados desde el 02-12 (≈125 expedientes de convalidación y programas aportados por estudiantes, no abiertos o solo identificados; 12 leídos en detalle)",
+   "pendientes": 11,
+   "nota": "Primera semana con la rama basada en el parche acumulado (25-11 y 02-12), que nunca llegó a main. Esta semana: noticia y calendario de la charla del 02-12 pasan a tiempo pasado y se agrega la charla al historial."
+  }
  ],
  "resumen_por_categoria": {
   "2026-11-25": {
@@ -23,22 +83,154 @@
    "Registro de elegibles 2026: matriz de evaluación de oferentes y una copia hecha por una cuenta no institucional (datos personales; no se abren)": 2,
    "Sesión 23-2026: carpetas de agenda (sin acta, transcripción ni acuerdos todavía)": 2,
    "Programas del III ciclo 2026: nueva versión oficial de IF7100": 1
+  },
+  "2026-12-09": {
+   "Sesión 23-2026 (10-12): carpetas de agenda con expedientes de convalidación de dos estudiantes (formularios, instrumentos de equivalencia, programas aportados, cédulas y certificaciones; datos personales)": "≈125",
+   "Actas del Consejo en bruto (SR-CIE-82, 73, 63, 64) y oficios internos (SR-CIE-66, 67, 78, 80)": 8,
+   "Oficios externos: CASR-54-2026 (relevo de coordinación del CASR), EFD-2282-2026 (Didáctica Universitaria)": 2,
+   "Registro de Elegibles.xlsx y matriz de oferentes (datos personales; no se copian)": 2,
+   "Informe de la charla con graduados y propuesta de informe de labores (borradores pendientes de aprobación)": 2
   }
  },
  "archivos": [
-  {"id": "1vObGsrLPWI45Q3LXdvdY--vS3xCN768b", "nombre": "IF7100_Ingeniería_de_Software_III_2026.pdf", "modificado": "2026-11-25", "decision": "publicado (reemplaza la versión del 20-11: evaluación 20/20/20/30/10 en lugar de 20/20/15/35/10; ya no trae la sección «Acreditación»)", "url": "https://drive.google.com/file/d/1vObGsrLPWI45Q3LXdvdY--vS3xCN768b/view"},
-  {"id": "1ZHvIji5LDh3zhG_W5ONdVL5B2GtlwOL_", "nombre": "Matriz de Evaluación de Oferentes (Plan 07).xlsx", "modificado": "2026-11-27", "decision": "descartado (datos personales de postulantes)"},
-  {"id": "1tFcfY6jbUfPfKbqs402FQUuHQlKXKcp_", "nombre": "Copia de Matriz de Evaluación de Oferentes (Plan 07).xlsx", "modificado": "2026-11-26", "decision": "descartado (datos personales; copia creada por una cuenta no institucional, reportado a Ito)"},
-  {"id": "14rz5ox2PIz-9kNgUqE8sj3Dx1lH4hRuR", "nombre": "SR-CIE-76-2026.pdf (CM 2027–2030 al CASR)", "modificado": "2026-11-20", "decision": "pendiente de decisión (fuente del estado del Compromiso de Mejora; sin resolución nueva al 02-12)", "url": "https://drive.google.com/file/d/14rz5ox2PIz-9kNgUqE8sj3Dx1lH4hRuR/view"},
-  {"id": "1F3wKiFdt3vs31xqyFhv6NjkpznR0Qho0", "nombre": "2.Informe_Ejecutivo_Compromiso_Mejora_2027-2030.pdf", "modificado": "2026-11-20", "decision": "pendiente de decisión (seis objetivos cargados ocultos; se publica al aprobarlo SINAES)", "url": "https://drive.google.com/file/d/1F3wKiFdt3vs31xqyFhv6NjkpznR0Qho0/view"},
-  {"id": "1CT4IPh6Oy-XArqbfKoWd9FpBPwbKgMbr", "nombre": "1.Matriz Compromiso de Mejora Compromiso (2027-2030).pdf", "modificado": "2026-11-20", "decision": "pendiente de decisión (contrastar con el informe ejecutivo al activar)"},
-  {"id": "1n2NKeZrA5epySWwzEoalzKJERFq9VRKc", "nombre": "Estructura_registro_docentes_elegibles_2025_BIE_Plan_07.pdf", "modificado": "2026-11-24", "decision": "pendiente de decisión (sesión 23-2026 sin acuerdo registrado en Drive; a lo sumo, cifras agregadas tras su aprobación)", "url": "https://drive.google.com/file/d/1n2NKeZrA5epySWwzEoalzKJERFq9VRKc/view"},
-  {"id": "1vT54cOH4uH52QXbfgdL6Kr84ggmYtak6#plan01", "nombre": "Programas III-26 oficiales con logo (cursos del Plan 01: IF4101, IF6000, IF6100, IF6200, IF7101, IF7102, IF7103)", "modificado": "2026-11-20", "decision": "pendiente de decisión", "nota": "El sitio no tiene sección de programas del Plan 01 (arrastrado)."},
-  {"id": "1rrkvdJbGZIdYFGllqpp5B5z3Or9bKYqV", "nombre": "VI-7223-2026 (proyecto 530-C6-369)", "decision": "pendiente de decisión (cargado oculto)", "url": "https://drive.google.com/file/d/1rrkvdJbGZIdYFGllqpp5B5z3Or9bKYqV/view", "nota": "Falta el aval del Consejo y aclarar la vigencia."},
-  {"id": "1-e_X5U2AkdL07dEwL1mhDn2Clho1A1VO", "nombre": "Gestión de la carrera Informatica.pdf (CAGC)", "decision": "pendiente de decisión (arrastrado; perfil académico profesional del Plan 07)"},
-  {"id": "1gXvgPYud7vJyUMAADrTDp-tYxrbDYx-b", "nombre": "VD-R- 6426-1997 Adición y Modificación 27-08-2021.pdf", "decision": "pendiente de decisión (arrastrado)"},
-  {"id": "1s4Yae0OETyCWTy43cIylmuVxQCKldRww", "nombre": "VD-R-6426-1997_creación_carrera.pdf", "decision": "pendiente de decisión (arrastrado)"},
-  {"id": "1rVuBSHd6YCvasT-qX0VTEnFgGr9jH4bq", "nombre": "Reglamentos de sedes (2023)", "decision": "pendiente de decisión (arrastrado)"},
-  {"id": "1DM8pmfk_X7e-mT0B3Pz4u1rMa8ydTMGba9zrkWij3wE", "nombre": "Taller de Trabajo N.º 26 (criterio de convalidación propuesto)", "decision": "pendiente de decisión (arrastrado)"}
+  {
+   "id": "1vObGsrLPWI45Q3LXdvdY--vS3xCN768b",
+   "nombre": "IF7100_Ingeniería_de_Software_III_2026.pdf",
+   "modificado": "2026-11-25",
+   "decision": "publicado (reemplaza la versión del 20-11: evaluación 20/20/20/30/10 en lugar de 20/20/15/35/10; ya no trae la sección «Acreditación»)",
+   "url": "https://drive.google.com/file/d/1vObGsrLPWI45Q3LXdvdY--vS3xCN768b/view"
+  },
+  {
+   "id": "1ZHvIji5LDh3zhG_W5ONdVL5B2GtlwOL_",
+   "nombre": "Matriz de Evaluación de Oferentes (Plan 07).xlsx",
+   "modificado": "2026-11-27",
+   "decision": "descartado (datos personales de postulantes)"
+  },
+  {
+   "id": "1tFcfY6jbUfPfKbqs402FQUuHQlKXKcp_",
+   "nombre": "Copia de Matriz de Evaluación de Oferentes (Plan 07).xlsx",
+   "modificado": "2026-11-26",
+   "decision": "descartado (datos personales; copia creada por una cuenta no institucional, reportado a Ito)"
+  },
+  {
+   "id": "14rz5ox2PIz-9kNgUqE8sj3Dx1lH4hRuR",
+   "nombre": "SR-CIE-76-2026.pdf (CM 2027–2030 al CASR)",
+   "modificado": "2026-11-20",
+   "decision": "pendiente de decisión (fuente del estado del Compromiso de Mejora; sin resolución nueva al 02-12)",
+   "url": "https://drive.google.com/file/d/14rz5ox2PIz-9kNgUqE8sj3Dx1lH4hRuR/view"
+  },
+  {
+   "id": "1F3wKiFdt3vs31xqyFhv6NjkpznR0Qho0",
+   "nombre": "2.Informe_Ejecutivo_Compromiso_Mejora_2027-2030.pdf",
+   "modificado": "2026-11-20",
+   "decision": "pendiente de decisión (seis objetivos cargados ocultos; se publica al aprobarlo SINAES)",
+   "url": "https://drive.google.com/file/d/1F3wKiFdt3vs31xqyFhv6NjkpznR0Qho0/view"
+  },
+  {
+   "id": "1CT4IPh6Oy-XArqbfKoWd9FpBPwbKgMbr",
+   "nombre": "1.Matriz Compromiso de Mejora Compromiso (2027-2030).pdf",
+   "modificado": "2026-11-20",
+   "decision": "pendiente de decisión (contrastar con el informe ejecutivo al activar)"
+  },
+  {
+   "id": "1n2NKeZrA5epySWwzEoalzKJERFq9VRKc",
+   "nombre": "Estructura_registro_docentes_elegibles_2025_BIE_Plan_07.pdf",
+   "modificado": "2026-11-24",
+   "decision": "pendiente de decisión (sesión 23-2026 sin acuerdo registrado en Drive; a lo sumo, cifras agregadas tras su aprobación)",
+   "url": "https://drive.google.com/file/d/1n2NKeZrA5epySWwzEoalzKJERFq9VRKc/view"
+  },
+  {
+   "id": "1vT54cOH4uH52QXbfgdL6Kr84ggmYtak6#plan01",
+   "nombre": "Programas III-26 oficiales con logo (cursos del Plan 01: IF4101, IF6000, IF6100, IF6200, IF7101, IF7102, IF7103)",
+   "modificado": "2026-11-20",
+   "decision": "pendiente de decisión",
+   "nota": "El sitio no tiene sección de programas del Plan 01 (arrastrado)."
+  },
+  {
+   "id": "1rrkvdJbGZIdYFGllqpp5B5z3Or9bKYqV",
+   "nombre": "VI-7223-2026 (proyecto 530-C6-369)",
+   "decision": "pendiente de decisión (cargado oculto)",
+   "url": "https://drive.google.com/file/d/1rrkvdJbGZIdYFGllqpp5B5z3Or9bKYqV/view",
+   "nota": "Falta el aval del Consejo y aclarar la vigencia."
+  },
+  {
+   "id": "1-e_X5U2AkdL07dEwL1mhDn2Clho1A1VO",
+   "nombre": "Gestión de la carrera Informatica.pdf (CAGC)",
+   "decision": "pendiente de decisión (arrastrado; perfil académico profesional del Plan 07)"
+  },
+  {
+   "id": "1gXvgPYud7vJyUMAADrTDp-tYxrbDYx-b",
+   "nombre": "VD-R- 6426-1997 Adición y Modificación 27-08-2021.pdf",
+   "decision": "pendiente de decisión (arrastrado)"
+  },
+  {
+   "id": "1s4Yae0OETyCWTy43cIylmuVxQCKldRww",
+   "nombre": "VD-R-6426-1997_creación_carrera.pdf",
+   "decision": "pendiente de decisión (arrastrado)"
+  },
+  {
+   "id": "1rVuBSHd6YCvasT-qX0VTEnFgGr9jH4bq",
+   "nombre": "Reglamentos de sedes (2023)",
+   "decision": "pendiente de decisión (arrastrado)"
+  },
+  {
+   "id": "1DM8pmfk_X7e-mT0B3Pz4u1rMa8ydTMGba9zrkWij3wE",
+   "nombre": "Taller de Trabajo N.º 26 (criterio de convalidación propuesto)",
+   "decision": "pendiente de decisión (arrastrado)"
+  },
+  {
+   "id": "17kiwVsJFFukft4PEcKIRciRSsmELuoK4",
+   "nombre": "Acta SR-CIE-82-2026 (sesión 22-2026)",
+   "modificado": "2026-12-08",
+   "decision": "descartado como fuente de publicación (acta en bruto); usada para verificar el estado de lo pendiente: el CM 2027–2030 fue aprobado por el Consejo y sigue en trámite (CASR, Vicerrectoría de Docencia, Rectoría, SINAES); sin oficio sobre el EDI"
+  },
+  {
+   "id": "1Xv8SYLCHbrMtQbeQUy20BIXDXp7aOghZ",
+   "nombre": "EFD-2282-2026.pdf",
+   "modificado": "2026-12-09",
+   "decision": "descartado (la Escuela de Formación Docente solo analizará impartir Didáctica Universitaria; sin fecha ni decisión)"
+  },
+  {
+   "id": "1NhvnW0TRv7pWXLvWx3z7mraubfez6ujM",
+   "nombre": "CASR-54-2026.pdf",
+   "modificado": "2026-12-09",
+   "decision": "descartado (relevo de la coordinación del CASR; no trata sobre la carrera ni sobre el Compromiso de Mejora)"
+  },
+  {
+   "id": "1uwH7v2RmtIW1g1WwaFM9z_JASEXOwO9Q",
+   "nombre": "SR-CIE-80-2026.pdf",
+   "modificado": "2026-12-08",
+   "decision": "descartado (uso interno de la CAGC: porcentaje de currículos docentes entregados por sede)"
+  },
+  {
+   "id": "1sgcyzu9o9SR7ru7pT6XJsTvmArqZHJ0J",
+   "nombre": "SR-CIE-78-2026.pdf",
+   "modificado": "2026-12-04",
+   "decision": "descartado (lista nominal de docentes con correos; solicitud en trámite)"
+  },
+  {
+   "id": "1imOIqHm6NwWKcbvGru2sVdEGyVZM8ns0",
+   "nombre": "SR-CIE-67-2026.pdf (CAGC, 05-10-2026)",
+   "modificado": "2026-12-08",
+   "decision": "descartado (solicitud interna de reunión)"
+  },
+  {
+   "id": "1xaTTfW47PMlQSMVEZ-sE4fkZfHKXKbun9NclD72-118",
+   "nombre": "Informe_Charla Graduados IIC-2026",
+   "modificado": "2026-12-04",
+   "decision": "pendiente de decisión (informe de evaluación; su aprobación está en la agenda de la sesión 23-2026). Solo se publicó que la charla se realizó el 02-12"
+  },
+  {
+   "id": "1sLiiVHYML0w1T0DWBAspm4hlAZD4-RcC",
+   "nombre": "SC-CD-402-2026.pdf y expedientes de convalidación (estudiantes)",
+   "modificado": "2026-12-09",
+   "decision": "descartado (casos de estudiantes particulares)"
+  },
+  {
+   "id": "1gU0sk4FHcgY6rG01i0Z7ynzxkUcVs0MS",
+   "nombre": "Registro de Elegibles.xlsx",
+   "modificado": "2026-12-08",
+   "decision": "descartado (datos personales). Pendiente de decisión: cifras agregadas tras su aprobación en la sesión 23-2026"
+  }
  ]
 }
