@@ -1,5 +1,5 @@
 {
- "ultima_revision": "2026-12-09T08:00:00-06:00",
+ "ultima_revision": "2026-12-16T08:05:00-06:00",
  "nota": "Registro incremental. Las revisiones anteriores quedan resumidas por categoría; un archivo ya registrado solo se revisa de nuevo si se modifica después de 'ultima_revision' o si está 'pendiente de decisión' (se arrastra en 'archivos'). No se registran datos personales: los archivos con datos de personas se agrupan por categoría, sin nombres.",
  "revisiones": [
   {
@@ -68,6 +68,15 @@
    "archivos_revisados": "≈190 creados o modificados desde el 02-12 (≈125 expedientes de convalidación y programas aportados por estudiantes, no abiertos o solo identificados; 12 leídos en detalle)",
    "pendientes": 11,
    "nota": "Primera semana con la rama basada en el parche acumulado (25-11 y 02-12), que nunca llegó a main. Esta semana: noticia y calendario de la charla del 02-12 pasan a tiempo pasado y se agrega la charla al historial."
+  },
+  {
+   "fecha": "2026-12-16",
+   "rama": "actualizacion-2026-12-16",
+   "cambios_publicados": 0,
+   "cambios_ocultos_actualizados": 0,
+   "archivos_revisados": "≈45 creados o modificados desde el 09-12 en la carpeta compartida (≈35 expedientes de convalidación de dos estudiantes y la planilla docente, no abiertos o solo identificados; 6 leídos en detalle más la transcripción de la sesión 23-2026)",
+   "pendientes": 11,
+   "nota": "Sin contenido nuevo publicable. Sesión 23-2026 (10-12): se aprobó en firme el Registro de Elegibles (71 de 83) y el informe de la charla, pero los documentos fuente traen datos personales o puntos abiertos. El PR n.º 1 sigue abierto sin fusionar; esta rama parte de él y solo agrega el registro."
   }
  ],
  "resumen_por_categoria": {
@@ -90,6 +99,13 @@
    "Oficios externos: CASR-54-2026 (relevo de coordinación del CASR), EFD-2282-2026 (Didáctica Universitaria)": 2,
    "Registro de Elegibles.xlsx y matriz de oferentes (datos personales; no se copian)": 2,
    "Informe de la charla con graduados y propuesta de informe de labores (borradores pendientes de aprobación)": 2
+  },
+  "2026-12-16": {
+   "Sesión 23-2026 (10-12): convocatoria SR-CIE-117-2026, transcripción y grabación (deliberación en bruto), informe de asistencia (datos personales)": 4,
+   "Expedientes de convalidación de dos estudiantes (formularios, instrumentos de equivalencia, programas aportados, oficios SO-RG-CIE-75 y 76-2026; datos personales)": "≈30",
+   "Informe del Registro de Elegibles Plan 07 (contiene nombres, puntajes y casos individuales; no se copia)": 1,
+   "Acta SR-CIE-82-2026 (sesión 22-2026), ahora aprobada; contenido ya procesado el 09-12": 1,
+   "Propuesta de informe de labores 2025-2026 (borrador) y planilla docente III-2026 (datos personales)": 2
   }
  },
  "archivos": [
@@ -136,7 +152,7 @@
    "id": "1n2NKeZrA5epySWwzEoalzKJERFq9VRKc",
    "nombre": "Estructura_registro_docentes_elegibles_2025_BIE_Plan_07.pdf",
    "modificado": "2026-11-24",
-   "decision": "pendiente de decisión (sesión 23-2026 sin acuerdo registrado en Drive; a lo sumo, cifras agregadas tras su aprobación)",
+   "decision": "pendiente de decisión (registro aprobado en firme el 10-12; publicar a lo sumo cifras agregadas, tras resolver los puntos abiertos del informe)",
    "url": "https://drive.google.com/file/d/1n2NKeZrA5epySWwzEoalzKJERFq9VRKc/view"
   },
   {
@@ -181,8 +197,8 @@
   {
    "id": "17kiwVsJFFukft4PEcKIRciRSsmELuoK4",
    "nombre": "Acta SR-CIE-82-2026 (sesión 22-2026)",
-   "modificado": "2026-12-08",
-   "decision": "descartado como fuente de publicación (acta en bruto); usada para verificar el estado de lo pendiente: el CM 2027–2030 fue aprobado por el Consejo y sigue en trámite (CASR, Vicerrectoría de Docencia, Rectoría, SINAES); sin oficio sobre el EDI"
+   "modificado": "2026-12-14",
+   "decision": "descartado como fuente de publicación (acta en bruto); usada para verificar el estado de lo pendiente: el CM 2027–2030 fue aprobado por el Consejo y sigue en trámite (CASR, Vicerrectoría de Docencia, Rectoría, SINAES); sin oficio sobre el EDI. 16-12: el acta ya figura aprobada en la sesión 23-2026 (10-12); se resuelve la alerta de fecha del 09-12"
   },
   {
    "id": "1Xv8SYLCHbrMtQbeQUy20BIXDXp7aOghZ",
@@ -218,7 +234,7 @@
    "id": "1xaTTfW47PMlQSMVEZ-sE4fkZfHKXKbun9NclD72-118",
    "nombre": "Informe_Charla Graduados IIC-2026",
    "modificado": "2026-12-04",
-   "decision": "pendiente de decisión (informe de evaluación; su aprobación está en la agenda de la sesión 23-2026). Solo se publicó que la charla se realizó el 02-12"
+   "decision": "pendiente de decisión (aprobado en firme el 10-12 según la transcripción; falta el acuerdo en acta y decidir qué cifras de participación se publican)"
   },
   {
    "id": "1sLiiVHYML0w1T0DWBAspm4hlAZD4-RcC",
@@ -230,7 +246,44 @@
    "id": "1gU0sk4FHcgY6rG01i0Z7ynzxkUcVs0MS",
    "nombre": "Registro de Elegibles.xlsx",
    "modificado": "2026-12-08",
-   "decision": "descartado (datos personales). Pendiente de decisión: cifras agregadas tras su aprobación en la sesión 23-2026"
+   "decision": "descartado (datos personales). Cifras agregadas: el Consejo aprobó en firme el registro el 10-12 (71 de 83), pero el informe fuente trae puntos abiertos (ver informe del 16-12); pendiente de decisión de Ito"
+  },
+  {
+   "id": "1iR4ygtATSY2mW04OVmK0A1k1lyCz4yu3VSs0f3-UXkA",
+   "nombre": "Informe del Registro de Elegibles Plan 07",
+   "modificado": "2026-12-10",
+   "decision": "pendiente de decisión (71 de 83 elegibles, ver informe; contiene nombres y puntajes individuales, no se copia; el propio informe lista puntos por resolver antes de publicar)",
+   "url": "https://docs.google.com/document/d/1iR4ygtATSY2mW04OVmK0A1k1lyCz4yu3VSs0f3-UXkA/edit"
+  },
+  {
+   "id": "1shl6sJZSHuA1newuCqBsI_njvM9dXUiE5B4oMRmP1Og",
+   "nombre": "Sesión Ordinaria No 23 de Consejo de Carrera (transcripción)",
+   "modificado": "2026-12-14",
+   "decision": "descartado como fuente de publicación (transcripción en bruto); usada solo para verificar el estado de lo pendiente: sin resolución sobre EDI, Acción Social, fechas del Simposio ni SINAES"
+  },
+  {
+   "id": "1BulEAQeDmYXFir_xCHoS9AOaLSkMRy-9",
+   "nombre": "Convocatoria SR-CIE-117-2026 (sesión 23-2026)",
+   "modificado": "2026-12-10",
+   "decision": "descartado (convocatoria interna; el orden del día incluye casos de estudiantes)"
+  },
+  {
+   "id": "1pX4Ws6NbDyFR4bVZqOGGzBVeUsigeSM7",
+   "nombre": "SO-RG-CIE-75-2026 y SO-RG-CIE-76-2026",
+   "modificado": "2026-12-09",
+   "decision": "descartado (casos de estudiantes particulares)"
+  },
+  {
+   "id": "1dHOxgqxitX7ZnfQlPGu1Wmo-JV49BxcDlUb-7-2PZpA",
+   "nombre": "Propuesta de informe de labores 2025-2026 SR-CIE",
+   "modificado": "2026-12-15",
+   "decision": "descartado (borrador; no se abrió)"
+  },
+  {
+   "id": "1S4nF0GdRnELDjtx3yCOW9qbbYRRQfiIQ",
+   "nombre": "2026 - III_Planilla Docente_Por_Recinto.xlsx",
+   "modificado": "2026-12-09",
+   "decision": "descartado (datos de docentes y cargas)"
   }
  ]
 }
